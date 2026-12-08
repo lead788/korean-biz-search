@@ -1,0 +1,53 @@
+{
+  "name": "korean-biz-search",
+  "version": "1.0.0",
+  "description": "업종·지역·키워드로 사업자를 찾는 통합 검색 Node.js 라이브러리 | Search Korean businesses by industry, region and keyword.",
+  "keywords": [
+    "korean",
+    "korea",
+    "business-search",
+    "company-search",
+    "lead-search",
+    "사업자검색",
+    "업체검색",
+    "업종검색",
+    "지역사업자",
+    "영업리스트",
+    "상호검색",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/biz_search?utm_source=npm&utm_medium=lib&utm_campaign=korean-biz-search",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-biz-search.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-biz-search/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
